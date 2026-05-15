@@ -1,5 +1,4 @@
-import Header from './componentes/Header'
-import Pesquisa from './componentes/Pesquisa'
+import Pesquisa from '../componentes/Pesquisa'
 import styled from 'styled-components'
 
 //no react todo componente é uma função
@@ -16,15 +15,14 @@ const AppContainer = styled.div`
 }
 `
 
-function App() {
+function Favoritos() {
   return (
     <AppContainer>
-      <Header />
       <Pesquisa />
     </AppContainer>
   );
 }
 
 
-export default App;
+export default Favoritos;
 

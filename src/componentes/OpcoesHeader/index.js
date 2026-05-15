@@ -1,5 +1,5 @@
 import styled from 'styled-components'
-const textoOpcoes = ['Categorias', 'Favoritos', 'Minha Estante']
+import { Link } from 'react-router-dom'
 //para usar JavaScript dentro da function do React tem que estar dentro de {}
 
 const Opcao = styled.li`
@@ -18,6 +18,8 @@ const Opcoes = styled.ul`
  display: flex;
 `
 
+const textoOpcoes = ['Categorias', 'Favoritos', 'Estante']
+
 function OpcoesHeader() {
     return (
         <Opcoes>
@@ -27,7 +29,7 @@ function OpcoesHeader() {
             <li className='opcao'><p>MINHA ESTANTE</p></li>
             <li className='opcao'><p>FAVORITOS</p></li> */}
             {textoOpcoes.map((texto) => (
-                <Opcao>{texto}</Opcao>
+                <Link to={`/${texto.toLowerCase()}`}><Opcao>{texto}</Opcao></Link>
             ))
             }
         </Opcoes >
