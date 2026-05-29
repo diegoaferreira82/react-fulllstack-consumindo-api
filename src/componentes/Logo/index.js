@@ -18,10 +18,10 @@ function Logo() {
         <LogoContainer>
             <LogoImg
                 src={logo}
-                alt='Logotipo da Alura'
+                alt='Logotipo'
                 className='logo-img'>
             </LogoImg>
-            <p><strong>Alura</strong>Books</p>
+            <p><strong>Livraria</strong></p>
         </LogoContainer>
     )
 

@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const livrosAPI = axios.create({
-    baseURL: 'http://localhost:8000/livros'
+    baseURL: 'https://alura-books-server-pejj.onrender.com/livros'
 });
 
 async function getLivros() {

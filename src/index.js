@@ -7,6 +7,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Header from './componentes/Header';
 import Favoritos from './rotas/Favoritos';
 
+
 const GlobalStyle = createGlobalStyle`
 body {
   margin: 0;

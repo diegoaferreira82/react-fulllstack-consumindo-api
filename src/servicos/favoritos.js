@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const favoritosAPI = axios.create({
-    baseURL: 'http://localhost:8000/favoritos'
+    baseURL: 'https://alura-books-server-pejj.onrender.com/favoritos'
 });
 
 async function getFavoritos() {
