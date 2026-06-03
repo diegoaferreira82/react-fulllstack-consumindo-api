@@ -6,6 +6,8 @@ import { createGlobalStyle } from 'styled-components';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Header from './componentes/Header';
 import Favoritos from './rotas/Favoritos';
+import Categorias from './rotas/Categorias';
+import Estante from './rotas/Estante';
 
 
 const GlobalStyle = createGlobalStyle`
@@ -36,8 +38,9 @@ root.render(
       <Header />
       <Routes>
         <Route path='/favoritos' element={<Favoritos />} />
+        <Route path='/estante' element={<Estante />} />
+        <Route path='/categorias' element={<Categorias />} />
         <Route path='/' element={<Home />} />
-
       </Routes>
     </BrowserRouter>
   </React.StrictMode>
